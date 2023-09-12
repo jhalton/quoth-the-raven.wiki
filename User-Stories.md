@@ -12,13 +12,24 @@
 * As a logged in user, I should be able to leave a review.
 
 
-### Owner Account
-* As the owner, I want to be able to make changes to the items in my store.
+### Admin Account
+* As the admin, I want to be able to make changes to the items in my store.
 
 
 ## Book
 * As a consumer I should see the front cover of the book and title and a summary of the book. I should see reviews at the bottom of the page. 
 * I should see a section with other books in the same genre, along with another section that shows books within a **collection**, such as a series.
-* As an owner I should be able to create, update, and delete a book.
+* As admin I should be able to create, update, and delete a book.
+
+## Collection
+* As a consumer I want to be able to view collections of books to browse for something I'm in the mood for. As a consumer I want to see a section of recommended books based on the same collection.
+* As admin I want to be able to create new collections and add books to them. 
 
 ## Cart
+* As a consumer I want to be able to add items to my cart. I want to see a picture of the book along with quantity, title, author, and price. 
+* As admin, I shouldn't have the option to add to cart because I cannot shop the site as admin...
+
+
+## Review
+* As a consumer who is _not_ logged in, I shouldn't be able to leave a review. Instead, there should be a link to log in. In that log in modal, there will also be the option to sign up.
+* As a consumer who is logged in, I want to be able to leave a review. I want to be able to declare whether my review includes spoilers and to give a pen name instead of using my actual name.
