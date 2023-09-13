@@ -4,7 +4,7 @@
 ![figma-landingpage-rough](https://github.com/jhalton/capstone/assets/114708167/c5a76e1e-3ddf-4360-98b2-57ceb492598b)
 
 ![figma-bookdetail-title](https://github.com/jhalton/capstone/assets/114708167/ce82adf3-e5ac-4b09-88ae-d018048c7bf7)
-
+![figma-bookdetail-rough](https://github.com/jhalton/capstone/assets/114708167/d334e539-4807-4863-bc0d-da9afca057ff)
 
 ![figma-login-title](https://github.com/jhalton/capstone/assets/114708167/87ce53d1-4700-4646-96ea-c8e79fc36d86)
 
