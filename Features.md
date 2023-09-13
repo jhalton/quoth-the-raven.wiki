@@ -36,3 +36,13 @@
 * **D** -A logged in consumer can delete their review. <br>
         -The admin can delete reviews. <br>
         -A consumer who is not logged in cannot delete reviews.
+
+## Cart
+* **C** -The consumer (both logged in and not) should be able to add items to their cart. <br>
+        -The admin does not have a cart available to add to.
+
+* **R** -The consumer should be able to see the items they add to their cart with an image of the book, the quantity they are ordering, the price (or subtotal if order multiple copies), and the current total for their cart. At the bottom of the cart you should see the option to checkout.
+
+* **U** -The consumer should be able to update the quantity of items in their cart as they are shopping.
+
+* **D** -The consumer should be able to delete items from their cart, and even empty their entire cart if they so choose.
