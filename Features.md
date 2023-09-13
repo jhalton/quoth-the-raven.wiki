@@ -15,10 +15,24 @@
 
 * **R** -All users should be able to see collections on the landing page and the book detail page. 
 
-* **U** -The admin should be able to edit what items exist in a collection. 
+* **U** -The admin should be able to edit what items exist in a collection. <br>
         -The logged in consumer should be able to add items to their wishlist. 
 
-* **D** -The admin should be able to delete items from a collection without deleting an item entirely from the app. 
+* **D** -The admin should be able to delete items from a collection without deleting an item entirely from the app. <br>
         -The logged in consumer should be able to remove items from their wishlist, whether by deleting from the list or (stretch) by adding it to their cart 
 
 
+# Stretch Goals
+
+## Reviews
+* **C** -The logged in consumer can create reviews. They can choose to declare whether their review includes spoilers. <br>
+        -If the consumer is not logged in, they cannot create a review. Instead, there will be a link to log in or sign up to leave a review. <br>
+        -The admin cannot leave a review.
+
+* **R** -All users can read reviews. These will be displayed at the bottom of the book detail page with a star rating and the review. They will appear in order of newest to oldest.
+
+* **U** -A logged in consumer can update their own reviews. 
+
+* **D** -A logged in consumer can delete their review. <br>
+        -The admin can delete reviews. <br>
+        -A consumer who is not logged in cannot delete reviews.
