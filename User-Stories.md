@@ -31,5 +31,6 @@
 
 
 ## Review
-* As a consumer who is _not_ logged in, I shouldn't be able to leave a review. Instead, there should be a link to log in. If I don't have a login, I'll be able to click a link in the modal to sign up instead <br>
+* As a consumer who is _not_ logged in, I shouldn't be able to leave a review. Instead, there should be a link to log in. If I don't have a login, I'll be able to click a link in the modal to sign up instead
 * As a consumer who is logged in, I want to be able to leave a review. I want to be able to declare whether my review includes spoilers and to give a pen name instead of using my actual name.
+* As admin, I want to be able to delete any review 
