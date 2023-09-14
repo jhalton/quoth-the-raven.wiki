@@ -5,6 +5,8 @@
 
 ![figma-bookdetail-title](https://github.com/jhalton/capstone/assets/114708167/ce82adf3-e5ac-4b09-88ae-d018048c7bf7)
 ![figma-bookdetail-rough](https://github.com/jhalton/capstone/assets/114708167/d334e539-4807-4863-bc0d-da9afca057ff)
+![figma-bookdetail-reviews](https://github.com/jhalton/capstone/assets/114708167/cd9ea21d-59ff-4b03-8708-5eaafb0e9668)
+
 
 ![figma-login-title](https://github.com/jhalton/capstone/assets/114708167/87ce53d1-4700-4646-96ea-c8e79fc36d86)
 
