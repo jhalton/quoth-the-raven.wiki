@@ -5,7 +5,9 @@
 
 ## Book Detail
 ![figma-bookdetail-rough](https://github.com/jhalton/capstone/assets/114708167/d334e539-4807-4863-bc0d-da9afca057ff)
+### *Book detail w/ reviews
 ![figma-bookdetail-reviews](https://github.com/jhalton/capstone/assets/114708167/cd9ea21d-59ff-4b03-8708-5eaafb0e9668)
+### Review modal
 ![figma-reviewmodal](https://github.com/jhalton/capstone/assets/114708167/0d7e543a-c7cf-40f2-817a-0742d7365aa3)
 
 
