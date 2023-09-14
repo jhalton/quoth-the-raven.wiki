@@ -10,3 +10,4 @@
 ### Review modal
 ![figma-reviewmodal](https://github.com/jhalton/capstone/assets/114708167/0d7e543a-c7cf-40f2-817a-0742d7365aa3)
 ![figma-updatereviewmodal](https://github.com/jhalton/capstone/assets/114708167/cf0b2560-b691-4baa-a2ae-4e8e8d7f885f)
+![figma-deletereviewmodal](https://github.com/jhalton/capstone/assets/114708167/8e51c28d-d8cf-42eb-849c-f199128f0ad1)
